@@ -19,7 +19,7 @@ Personal solutions for the training exercises in *SQL Queries for Mere Mortals* 
 ### Part IV: Summarizing and Grouping Data
 - [X] Chapter 12: Simple Totals
 - [X] Chapter 13: Grouping Data
-- [ ] Chapter 14: Filtering Grouped Data
+- [X] Chapter 14: Filtering Grouped Data
 
 ### Part V: Modifying Sets of Data
 - [ ] Chapter 15: Updating Sets of Data
