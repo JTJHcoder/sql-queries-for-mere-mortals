@@ -23,7 +23,7 @@ Personal solutions for the training exercises in *SQL Queries for Mere Mortals* 
 
 ### Part V: Modifying Sets of Data
 - [X] Chapter 15: Updating Sets of Data
-- [ ] Chapter 16: Inserting Sets of Data
+- [X] Chapter 16: Inserting Sets of Data
 - [ ] Chapter 17: Deleting Sets of Data
 
 ### Part VI: Introduction to Solving Tough Problems
